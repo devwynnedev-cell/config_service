@@ -1,0 +1,7 @@
+fastapi==0.116.1
+pydantic==2.11.7
+pytest==8.4.1
+httpx==0.28.1
+uvicorn==0.27.1  # Required for running FastAPI applications
+python-multipart==0.0.9  # Required for form data handling
+python-jose[cryptography]==3.3.0  # Required for JWT handling
