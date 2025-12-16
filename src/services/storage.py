@@ -5,7 +5,7 @@ from pathlib import Path
 import asyncio
 from fastapi import HTTPException
 
-from ..models.config import ConfigurationBase, ConfigurationCreate, ConfigurationUpdate, ConfigurationResponse
+from models.config import ConfigurationBase, ConfigurationCreate, ConfigurationUpdate, ConfigurationResponse
 
 class StorageService:
     """File-based storage service for configuration data"""
